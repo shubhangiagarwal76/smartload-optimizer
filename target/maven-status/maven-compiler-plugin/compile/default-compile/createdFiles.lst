@@ -1,0 +1,10 @@
+com\shubhangiagarwal\loadoptimizer\dto\OptimizeResponse$OptimizeResponseBuilder.class
+com\shubhangiagarwal\loadoptimizer\controller\LoadOptimizerController.class
+com\shubhangiagarwal\loadoptimizer\dto\OptimizeResponse.class
+com\shubhangiagarwal\loadoptimizer\dto\TruckDto.class
+com\shubhangiagarwal\loadoptimizer\LoadOptimizerApplication.class
+com\shubhangiagarwal\loadoptimizer\dto\OrderDto.class
+com\shubhangiagarwal\loadoptimizer\service\LoadOptimizerService$SubsetResult.class
+com\shubhangiagarwal\loadoptimizer\exception\GlobalExceptionHandler.class
+com\shubhangiagarwal\loadoptimizer\service\LoadOptimizerService.class
+com\shubhangiagarwal\loadoptimizer\dto\OptimizeRequest.class
